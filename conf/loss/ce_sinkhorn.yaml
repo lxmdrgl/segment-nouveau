@@ -1,0 +1,7 @@
+name: ce_sinkhorn
+sinkhorn_weight: 1.0
+p: 2
+blur: 1.0
+max_samples: 5000
+epsilon: 1.0e-8
+eval_seed: 0
